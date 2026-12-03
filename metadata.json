@@ -1,0 +1,6 @@
+{
+  "name": "GRC Command — Enterprise GRC & AVP Interview Workbench",
+  "description": "Interactive corporate Enterprise GRC learning simulator, IRM operations workbench, and AVP / Senior Manager interview preparation studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
